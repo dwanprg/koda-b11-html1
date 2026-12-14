@@ -5,3 +5,5 @@
 3. Gunakan seluruh basic formatting yang ada di html.
 4. Tidak menggunakan css dan syle attribute.
 5. Push ke remote repository dengan menggunakan git.
+
+   ![Tampilan Artikel](./images/article.jpeg)
