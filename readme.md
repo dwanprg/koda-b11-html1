@@ -1,8 +1,8 @@
-## MINITASK HTML
+## MINITASK CSS
 
-1. Melakukan research untuk atribut yang bisa digunakan di dalam tag yang sudah diimplemantasikan pada minitask sebelumnya.
-2. Terapkan perubahannya agar mengetahui perbedaan sesudah dan sebelum menggunakan attribute.
-3. Lakukan commit dan push ke repository remote dengan pesan yang sesuai.
+1. Membuat versi minitask teks paragraf sebelumnya, ke dalam bentuk css.
+2. CSS dibuatkan secara inline.
+3. Hindari penggunaan obselete tag dan attribute.
 
 ### Hasil Artikel
 
@@ -19,3 +19,4 @@
 ### Hasil Bisnis
 
 ![Tampilan Bisnis](./images/bisnis.jpeg)
+
