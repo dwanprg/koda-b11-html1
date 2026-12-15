@@ -1,8 +1,6 @@
 ## MINITASK CSS
 
-1. Membuat versi minitask teks paragraf sebelumnya, ke dalam bentuk css.
-2. CSS dibuatkan secara inline.
-3. Hindari penggunaan obselete tag dan attribute.
+Membuat inline css menjadi external css
 
 ### Hasil Artikel
 
