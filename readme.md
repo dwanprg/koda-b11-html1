@@ -6,12 +6,6 @@
 4. Tidak menggunakan css dan syle attribute.
 5. Push ke remote repository dengan menggunakan git.
 
-### Hasil Artikel
-
-<p align="center">
-  <img src="./images/article.jpeg" alt="Tampilan Artikel" width="300">
-</p>
-
 ## Tag HTML yang Dipakai
 
 - `<!doctype html>` : Menandakan dokumen HTML5.
@@ -27,3 +21,10 @@
 - `<i>` : Teks miring untuk istilah asing.
 - `<b>` : Teks tebal untuk bagian penting.
 - `<ol>` & `<li>` : Daftar bernomor.
+
+
+### Hasil Artikel
+
+<p align="center">
+  <img src="./images/article.jpeg" alt="Tampilan Artikel" width="350">
+</p>
