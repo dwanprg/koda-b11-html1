@@ -18,6 +18,7 @@
 - `<p>` : Paragraf (pakai `align="justify"` biar rata kiri-kanan).
 - `<font>` : Mengatur ukuran huruf pertama paragraf awal (`size="20"`).
 - `<a>` : Membuat tautan/link ke halaman lain (seperti arti kata di `kbbi/teknologi.html`, `kbbi/digital.html`, dan `kbbi/bisnis.html`).
+- `<br>` : Memindah baris teks (ganti baris) di halaman KBBI.
 - `<i>` : Teks miring untuk istilah asing.
 - `<b>` : Teks tebal untuk bagian penting dan judul poin.
 - `<ol>` & `<li>` : Daftar bernomor untuk poin peran teknologi dalam bisnis.
