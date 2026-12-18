@@ -9,7 +9,7 @@
 ## Tag HTML yang Dipakai
 
 - `<!doctype html>` : Menandakan dokumen HTML5.
-- `<html>` : Tag utama pembungkus halaman.
+- `<html>` : Tag utama pembungkus halaman (`lang="id"`).
 - `<head>` : Bagian informasi halaman.
 - `<meta>` : Pengaturan karakter, layar responsif, dan deskripsi halaman.
 - `<title>` : Judul di tab browser.
