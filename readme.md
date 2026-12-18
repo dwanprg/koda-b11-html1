@@ -8,4 +8,22 @@
 
 ### Hasil Artikel
 
-![Tampilan Artikel](./images/article.jpeg)
+<p align="center">
+  <img src="./images/article.jpeg" alt="Tampilan Artikel" width="300">
+</p>
+
+## Tag HTML yang Dipakai
+
+- `<!doctype html>` : Menandakan dokumen HTML5.
+- `<html>` : Tag utama pembungkus halaman.
+- `<head>` : Bagian informasi halaman.
+- `<meta>` : Pengaturan karakter, layar responsif, dan deskripsi halaman.
+- `<title>` : Judul di tab browser.
+- `<body>` : Isi utama halaman yang tampil.
+- `<h1>` : Judul artikel.
+- `<h2>` : Subjudul bagian artikel.
+- `<p>` : Paragraf (pakai `align="justify"` biar rata kiri-kanan).
+- `<font>` : Mengatur ukuran huruf pertama paragraf awal.
+- `<i>` : Teks miring untuk istilah asing.
+- `<b>` : Teks tebal untuk bagian penting.
+- `<ol>` & `<li>` : Daftar bernomor.
