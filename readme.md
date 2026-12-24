@@ -25,11 +25,11 @@ Merubah inline css menjadi external css
 ### Selektor & Properti CSS (`style/style.css`)
 
 - `body` : Mengatur jarak tepi (`margin: 50px`), latar belakang (`background-color: black`), dan warna teks (`color: whitesmoke`).
-- `h1:hover` : Mengubah warna judul utama menjadi merah (`color: red`) dan rata kiri-kanan (`text-align: justify`) saat kursor diarahkan ke atasnya.
+- `h1` & `h1:hover` : Meratakan judul utama kiri-kanan (`text-align: justify`) dan mengubah warnanya menjadi merah (`color: red`) saat kursor diarahkan ke atasnya.
 - `.post` : Mengatur teks pada tanggal posting dan subjudul pertama menjadi rata kiri-kanan berwarna merah.
 - `.span:hover` : Membesarkan huruf pertama paragraf (`font-size: 50px`) dan mengubah warnanya menjadi `maroon` saat diarahkan kursor.
 - `p` : Meratakan semua paragraf kiri-kanan (`text-align: justify`).
-- `img` : Mengatur lebar gambar (`width: 500px`) dan perataan (`text-align: center`).
+- `img` : Mengatur lebar gambar (`width: 500px`) dan memosisikannya di tengah (`display: block; margin: 0 auto`).
 - `a` : Mengatur warna tautan/link menjadi hijau terang (`color: chartreuse`).
 
 ### Hasil Tampilan Artikel
@@ -55,5 +55,3 @@ Merubah inline css menjadi external css
 <p align="center">
   <img src="./images/bisnis.jpeg" alt="Tampilan Bisnis" width="350">
 </p>
-
-
