@@ -1,6 +1,6 @@
 ## MINITASK HTML
 
-1. Membuat dokumen htm (index.html).
+1. Membuat dokumen html (index.html).
 2. Buatkan 3 paragraf teks dengan judul bebas.
 3. Gunakan seluruh basic formatting yang ada di html.
 4. Tidak menggunakan css dan syle attribute.
