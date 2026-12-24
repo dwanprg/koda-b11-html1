@@ -2,7 +2,7 @@
 
 1. Membuat versi minitask teks paragraf sebelumnya, ke dalam bentuk css.
 2. CSS dibuatkan secara inline.
-3. Hindari penggunaan obselete tag dan attribute.
+3. Hindari penggunaan obsolete tag dan attribute.
 
 ## Tag HTML yang Dipakai
 
@@ -17,9 +17,10 @@
 - `<h2>` : Subjudul bagian artikel.
 - `<p>` : Paragraf isi artikel.
 - `<img>` : Menampilkan gambar artikel (`src`, `alt`, `width`).
-- `<a>` : Membuat tautan/link ke halaman lain (`kbbi/teknologi.html`, `kbbi/digital.html`, `kbbi/bisnis.html`).
+- `<a>` : Membuat tautan/link ke halaman lain (`kbbi/teknologi.html`, `kbbi/digital.html`, `kbbi/bisnis.html`) maupun ke sumber eksternal.
 - `<i>` : Teks miring untuk istilah asing.
 - `<b>` : Teks tebal untuk bagian penting, huruf pertama paragraf, dan judul poin.
+- `<br>` : Pemisah baris pada halaman penjelasan KBBI.
 - `<ol>` & `<li>` : Daftar bernomor untuk poin peran teknologi dalam bisnis.
 
 ## Properti CSS (Inline) yang Dipakai
@@ -53,4 +54,3 @@
 <p align="center">
   <img src="./images/bisnis.jpeg" alt="Tampilan Bisnis" width="350">
 </p>
-
